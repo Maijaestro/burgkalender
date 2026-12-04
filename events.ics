@@ -1881,6 +1881,14 @@ LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/naturally-7/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:17 Hippies „Clowns & Angels“
+DTSTART:20270724T173000Z
+DURATION:PT2H
+UID:7d49175913ae21fb3e7b0be437aee056
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/17-hippies/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Marialy Pacheco Trio feat. Nils Wülker
 DTSTART:20270725T160000Z
 DURATION:PT2H
@@ -1899,6 +1907,15 @@ URL:https://www.burg-wilhelmstein.com/veranstaltungen/schiller-sommerklang
  -2027/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kokubu – The Drums Of Japan
+DTSTART:20270807T170000Z
+DURATION:PT2H
+UID:67859304d84c46247abe857576cb1bd3
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/kokubu-the-drums-of-
+ japan/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spider Murphy Gang – 50 Jahre Rock’n’Roll Jubiläumskonzert
 DTSTART:20270813T173000Z
 DURATION:PT2H
@@ -1914,6 +1931,15 @@ DURATION:PT2H
 UID:02262ad6e513199791678c5f1adb6d84
 LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/safri-duo/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joris – Solstånd Open Air 2027
+DTSTART:20270815T170000Z
+DURATION:PT2H
+UID:02da8b19d3c950d215a210bd6285febb
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/joris-solstand-open-
+ air-tour-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Alain Frei – Jetzt!
@@ -1985,6 +2011,14 @@ UID:6cd04db636f0726afaf774b8775e4bf8
 LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/bjoern-von-morgenste
  rn/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Sweet – Rockin’ For Eternity
+DTSTART:20270905T160000Z
+DURATION:PT2H
+UID:da5e2d6d81741c4f84d5543a503172ba
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/the-sweet/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Benefizshow: RebellComedy & friends
