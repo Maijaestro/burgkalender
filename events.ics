@@ -1865,10 +1865,10 @@ LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/a-tribute-to-amy/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Götz Alsmann & Band
+SUMMARY:Götz Alsmann & Band „Kompliment“
 DTSTART:20270718T160000Z
 DURATION:PT2H
-UID:988951eeb95758501489a45159bd2f24
+UID:9e820b7c3292a2304048b406c4346f5d
 LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/goetz-alsmann/
 END:VEVENT
@@ -2011,6 +2011,15 @@ UID:6cd04db636f0726afaf774b8775e4bf8
 LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/bjoern-von-morgenste
  rn/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Björn Von Morgenstern – Kreisverkehrfest  Zusatztermin
+DTSTART:20270902T173000Z
+DURATION:PT2H
+UID:079cee104fdaad5b6280bb3e36367d98
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/bjoern-von-morgenste
+ rn-kreisverkehrfest-buwi2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Sweet – Rockin’ For Eternity
