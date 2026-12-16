@@ -1958,6 +1958,15 @@ LOCATION:Burg Wilhelmstein\, 52146 Würselen
 URL:https://www.burg-wilhelmstein.com/veranstaltungen/frau-hoepker/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Louis Philippson Solo – Live 2027
+DTSTART:20270824T173000Z
+DURATION:PT2H
+UID:ef650752a915623444b20f8ae98bf667
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/louis-philippson-sol
+ o-live-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Gerburg Jahnke – Frau Jahnke hat eingeladen … 2027
 DTSTART:20270825T173000Z
 DURATION:PT2H
