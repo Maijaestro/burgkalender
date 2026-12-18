@@ -1916,6 +1916,15 @@ URL:https://www.burg-wilhelmstein.com/veranstaltungen/kokubu-the-drums-of-
  japan/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Chris De Burgh – A summer night with Chris de Burgh
+DTSTART:20270809T170000Z
+DURATION:PT2H
+UID:3eb72a0328c8fc0798ee9b0041854ef2
+LOCATION:Burg Wilhelmstein\, 52146 Würselen
+URL:https://www.burg-wilhelmstein.com/veranstaltungen/chris-de-burgh-a-sum
+ mer-night-with-chris-de-burgh-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spider Murphy Gang – 50 Jahre Rock’n’Roll Jubiläumskonzert
 DTSTART:20270813T173000Z
 DURATION:PT2H
